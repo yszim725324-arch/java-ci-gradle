@@ -1,4 +1,4 @@
-name: Java CI - Level 2
+name: Java CI - Level 3
 on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
@@ -15,3 +15,13 @@ jobs:
       - name: Build and verify
         shell: bash
         run: ./gradlew clean build
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: quality-reports
+          path: |
+            build/reports/
+            build/test-results/
+          if-no-files-found: ignore
+          retention-days: 7

@@ -1,4 +1,4 @@
-plugins { id 'application' }
+plugins { id 'application'; id 'checkstyle' }
 group = 'example'
 version = '1.0.0'
 java { toolchain { languageVersion = JavaLanguageVersion.of(25) } }
@@ -7,6 +7,7 @@ tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
 
 repositories { mavenCentral() }
 dependencies {
+    implementation 'org.apache.commons:commons-lang3:3.18.0'
     testImplementation platform('org.junit:junit-bom:6.0.2')
     testImplementation 'org.junit.jupiter:junit-jupiter'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
@@ -16,3 +17,5 @@ test {
     testLogging { events 'passed', 'skipped', 'failed' }
 }
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+checkstyle { toolVersion = '14.3.0'; ignoreFailures = false }
