@@ -1,4 +1,4 @@
-name: Java CI - Level 1
+name: Java CI - Level 2
 on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
@@ -14,4 +14,4 @@ jobs:
       - uses: gradle/actions/setup-gradle@v6
       - name: Build and verify
         shell: bash
-        run: ./gradlew compileJava
+        run: ./gradlew clean build
