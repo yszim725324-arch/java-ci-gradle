@@ -1,6 +1,6 @@
 # Java CI/CD Gradle 실습
 
-Java_CICD_Gradle.pdf 기준 Level 1. 저장소명은 java-ci-gradle이며 PDF 프로젝트명 java-ci-lab을 유지합니다.
+Java_CICD_Gradle.pdf 기준 Level 2. 저장소명은 java-ci-gradle이며 PDF 프로젝트명 java-ci-lab을 유지합니다.
 Java25, Gradle9.9.2 Wrapper, JUnit6.0.2, Commons Lang3 3.18.0, Checkstyle14.3.0, JaCoCo0.8.14.
 
 ## 실행
